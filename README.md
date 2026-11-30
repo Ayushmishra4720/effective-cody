@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Ayushmishra4720/effective-cody/tree/master/0189-rotate-array) |
 | [0645-set-mismatch](https://github.com/Ayushmishra4720/effective-cody/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
@@ -17,4 +18,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/Ayushmishra4720/effective-cody/tree/master/0645-set-mismatch) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Ayushmishra4720/effective-cody/tree/master/0189-rotate-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Ayushmishra4720/effective-cody/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
